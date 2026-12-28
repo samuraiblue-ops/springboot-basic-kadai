@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="https://www.thymeleaf.org">
+	<head>
+		<meta charset="UTF-8">
+		<title>Insert title here</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+	</head>
+	<body>
+		<h2>入力内容をご確認ください。</h2>
+		
+		<table border="1">
+			<tr>
+				<th style="font-weight: bold; text-align: center;">項目</th>
+				<th style="font-weight: bold; text-align: center;">入力内容</th>
+			</tr>
+			
+			<tr>
+				<td>お名前</td>
+				<td th:text="${name}"></td>
+			</tr>
+			
+			<tr>
+				<td>メールアドレス</td>
+				<td th:text="${email}"></td>
+			</tr>
+			
+			<tr>
+				<td>お問い合わせ内容</td>
+				<td th:text="${message}"></td>
+			</tr>
+		</table>
+	</body>
+</html>
